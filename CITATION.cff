@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "CAMP"
+type: software
+abstract: "Build and simulate every possible pair from a set of genome-scale metabolic models to find the two-species communities best suited to making a chosen metabolite, then predict knockouts that raise production further."
+authors:
+  - given-names: "Maziya"
+    family-names: "Ibrahim"
+  - given-names: "Karthik"
+    family-names: "Raman"
+repository-code: "https://github.com/RamanLab/CAMP"
+url: "https://ramanlab.github.io/software/camp/"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Two-species community design of Lactic Acid Bacteria for optimal production of Lactate"
+  authors:
+    - given-names: "Maziya"
+      family-names: "Ibrahim"
+    - given-names: "Karthik"
+      family-names: "Raman"
+  journal: "Computational and Structural Biotechnology Journal"
+  year: 2021
+  volume: "19"
+  start: "6039"
+  end: "6049"
+  doi: "10.1016/j.csbj.2021.11.009"
+
