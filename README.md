@@ -1,4 +1,6 @@
 # **CAMP** 
+
+[![Protocol](https://img.shields.io/badge/Protocol-Methods_Mol_Biol-b45309)](https://doi.org/10.1007/978-1-0716-5080-6_11) [![Project page](https://img.shields.io/badge/Project_page-ramanlab.github.io-ee2128)](https://ramanlab.github.io/software/camp/) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
  **C**o-culture/**C**ommunity **A**nalyses for **M**etabolite **P**roduction is a computational analyses framework which allows generation and evaluation of numerous microbial communities for optimal production of a metabolite of interest. 
 
 ### Overview
@@ -17,3 +19,17 @@ All simulations were performed in MATLAB R2018a (MathWorks Inc., USA) using:
 
 ### Research Article Link
 [Link to Article](https://doi.org/10.1016/j.csbj.2021.11.009)
+
+**Step-by-step protocol.** A detailed walkthrough is published in *Methods in Molecular Biology*. If you followed it, please also cite:
+
+> Maziya Ibrahim, Karthik Raman (2026). Constraint-Based Modeling of Microbial Communities for Metabolite Production. *Methods Mol Biol* **3006**:221–231. [doi:10.1007/978-1-0716-5080-6_11](https://doi.org/10.1007/978-1-0716-5080-6_11)
+
+## Learn more
+
+- **Project page:** [ramanlab.github.io/software/camp](https://ramanlab.github.io/software/camp/): an overview, how others have used it, and related publications
+- **Blog: CAMP, the perfect bacterial matchmaker:** https://rbcdsai.iitm.ac.in/blogs/camp-the-perfect-bacterial-matchmaker/
+- **Lab:** [Computational Systems Biology Lab, IIT Madras](https://ramanlab.github.io/)
+
+## License
+
+Released under the [MIT License](LICENSE).
